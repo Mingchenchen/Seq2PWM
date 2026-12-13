@@ -209,7 +209,7 @@ The repository contains two labeled tables for installation checks and direct in
 
 The complete processed training data, exact train/validation/test splits, ten-fold weights, and per-example predictions are distributed through the versioned Zenodo reproducibility archive:
 
-<https://doi.org/10.5281/zenodo.23534817>
+<https://doi.org/10.5281/zenodo.23842344>
 
 Full training datasets and large derived artifacts are kept out of Git history. See [`data/README.md`](data/README.md) for the expected archive documentation and data-path mapping.
 
