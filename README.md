@@ -100,7 +100,7 @@ Seq2PWM/
 ├── generate_embeddings.py
 ├── train.py
 ├── train_ablation.py
-├── infer.py
+├── requirements-full.txt
 └── requirements.txt
 ```
 
