@@ -263,11 +263,23 @@ Additional experiment dependencies are listed in `requirements-full.txt`.
 
 ## Citation
 
-Until the article receives a DOI, cite the software release and manuscript:
+If you use Seq2PWM in your work, please cite our preprint:
 
 > Junchen Luo, Yunzhi Lang, Zhi Wang, Xiaoliang Sunney Xie, and Mingchen Chen.
-> *Prediction of DNA-binding Specificity from Transcription Factor Sequences.*
-> 2026.
+> **Prediction of DNA-binding specificity from transcription factor sequences.**
+> *bioRxiv* (2026). doi: [10.64898/2026.12.05.771562](https://doi.org/10.64898/2026.12.05.771562)
+
+```bibtex
+@article{luo2026seq2pwm,
+  title   = {Prediction of {DNA}-binding specificity from transcription factor sequences},
+  author  = {Luo, Junchen and Lang, Yunzhi and Wang, Zhi and Xie, Xiaoliang Sunney and Chen, Mingchen},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.05.771562},
+  url     = {https://doi.org/10.64898/2026.12.05.771562},
+  note    = {Preprint}
+}
+```
 
 
 ## License
